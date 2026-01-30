@@ -1,0 +1,177 @@
+[
+    {
+        "id": 1,
+        "name": "TCS",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Technology",
+        "employees": 600000
+    },
+    {
+        "id": 2,
+        "name": "Reliance Industries",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Energy",
+        "employees": 230000
+    },
+    {
+        "id": 3,
+        "name": "Infosys",
+        "location": "Bangalore, Karnataka",
+        "industry": "Technology",
+        "employees": 330000
+    },
+    {
+        "id": 4,
+        "name": "HDFC Bank",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Finance",
+        "employees": 170000
+    },
+    {
+        "id": 5,
+        "name": "Wipro",
+        "location": "Bangalore, Karnataka",
+        "industry": "Technology",
+        "employees": 250000
+    },
+    {
+        "id": 6,
+        "name": "Larsen & Toubro",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Construction",
+        "employees": 50000
+    },
+    {
+        "id": 7,
+        "name": "HCL Technologies",
+        "location": "Noida, Uttar Pradesh",
+        "industry": "Technology",
+        "employees": 220000
+    },
+    {
+        "id": 8,
+        "name": "Maruti Suzuki",
+        "location": "New Delhi, Delhi",
+        "industry": "Automotive",
+        "employees": 40000
+    },
+    {
+        "id": 9,
+        "name": "Sun Pharmaceutical",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Pharmaceuticals",
+        "employees": 38000
+    },
+    {
+        "id": 10,
+        "name": "Bharti Airtel",
+        "location": "New Delhi, Delhi",
+        "industry": "Telecommunications",
+        "employees": 20000
+    },
+    {
+        "id": 11,
+        "name": "Adani Enterprises",
+        "location": "Ahmedabad, Gujarat",
+        "industry": "Energy",
+        "employees": 23000
+    },
+    {
+        "id": 12,
+        "name": "Kotak Mahindra Bank",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Finance",
+        "employees": 75000
+    },
+    {
+        "id": 13,
+        "name": "Mahindra & Mahindra",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Automotive",
+        "employees": 260000
+    },
+    {
+        "id": 14,
+        "name": "Bajaj Finance",
+        "location": "Pune, Maharashtra",
+        "industry": "Finance",
+        "employees": 35000
+    },
+    {
+        "id": 15,
+        "name": "Asian Paints",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Manufacturing",
+        "employees": 12000
+    },
+    {
+        "id": 16,
+        "name": "Titan Company",
+        "location": "Bangalore, Karnataka",
+        "industry": "Retail",
+        "employees": 11000
+    },
+    {
+        "id": 17,
+        "name": "Zomato",
+        "location": "Gurgaon, Haryana",
+        "industry": "Technology",
+        "employees": 5000
+    },
+    {
+        "id": 18,
+        "name": "Nestlé India",
+        "location": "Gurgaon, Haryana",
+        "industry": "Food & Beverage",
+        "employees": 8000
+    },
+    {
+        "id": 19,
+        "name": "Swiggy",
+        "location": "Bangalore, Karnataka",
+        "industry": "Technology",
+        "employees": 6000
+    },
+    {
+        "id": 20,
+        "name": "Paytm",
+        "location": "Noida, Uttar Pradesh",
+        "industry": "Finance",
+        "employees": 10000
+    },
+    {
+        "id": 21,
+        "name": "Dr. Reddy's Laboratories",
+        "location": "Hyderabad, Telangana",
+        "industry": "Pharmaceuticals",
+        "employees": 24000
+    },
+    {
+        "id": 22,
+        "name": "Cipla",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Pharmaceuticals",
+        "employees": 26000
+    },
+    {
+        "id": 23,
+        "name": "Nykaa",
+        "location": "Mumbai, Maharashtra",
+        "industry": "Retail",
+        "employees": 3000
+    },
+    {
+        "id": 24,
+        "name": "Ola Electric",
+        "location": "Bangalore, Karnataka",
+        "industry": "Automotive",
+        "employees": 4500
+    },
+    {
+        "id": 25,
+        "name": "ITC Limited",
+        "location": "Kolkata, West Bengal",
+        "industry": "Conglomerate",
+        "employees": 36000
+    }
+]
